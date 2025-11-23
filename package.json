@@ -26,16 +26,29 @@
     "@builder.io/qwik": "^1.17.2",
     "@builder.io/qwik-city": "^1.17.2",
     "@eslint/js": "latest",
-    "@types/node": "20.19.0",
+    "@tailwindcss/vite": "^4.1.4",
+    "@types/node": "^24.10.1",
+    "@types/pg": "^8.15.6",
     "eslint": "9.32.0",
     "eslint-plugin-qwik": "^1.17.2",
     "globals": "16.4.0",
     "prettier": "3.6.2",
-    "typescript": "5.4.5",
+    "prettier-plugin-tailwindcss": "^0.6.11",
+    "prisma": "^7.0.0",
+    "tailwindcss": "^4.1.4",
+    "tsx": "^4.20.6",
+    "typescript": "^5.4.5",
     "typescript-eslint": "8.38.0",
     "typescript-plugin-css-modules": "latest",
     "undici": "*",
     "vite": "7.1.11",
     "vite-tsconfig-paths": "^4.2.1"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.0.0",
+    "@prisma/client": "^7.0.0",
+    "dotenv": "^17.2.3",
+    "google-auth-library": "^10.5.0",
+    "pg": "^8.16.3"
   }
 }
